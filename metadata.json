@@ -1,0 +1,6 @@
+{
+  "name": "Español — Հայերեն: El transporte y el aeropuerto",
+  "description": "Интерактивный тренажёр испанского языка для армяноязычных учеников (A1–A2): диалоги, ролевые игры, ситуации и словарь по темам «Транспорт» и «Аэропорт» с переводом по клику.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
